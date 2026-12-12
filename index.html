@@ -1,0 +1,208 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0B0C10">
+  <meta name="description" content="bluenbeige™ — a small signal, still growing.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="bluenbeige ™ — A small signal, still growing">
+  <meta property="og:description" content="A small signal, still growing.">
+  <title>bluenbeige ™ — A small signal, still growing</title>
+  <!-- Classical serif display, readable body text, and compact mono labels. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400;500&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,500;1,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Italianno&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body class="is-welcome">
+  <!-- Shared brand gradients keep every star emblem in the blue, beige, and orange palette. -->
+  <svg class="svg-defs" aria-hidden="true" focusable="false"><defs>
+    <linearGradient id="brandStarGradient" x1="0" y1="1" x2="1" y2="0"><stop offset="0%" stop-color="#FF642D"/><stop offset="48%" stop-color="#FFC46B"/><stop offset="100%" stop-color="#F04B25"/></linearGradient>
+  </defs></svg>
+  <!-- Cinematic 48-second Nebula Leftover intro. Skip is available after two seconds. -->
+  <section class="nebula-intro" id="nebulaIntro" aria-label="Nebula Leftover cinematic introduction">
+    <canvas id="nebulaCanvas" aria-hidden="true"></canvas>
+    <div class="nebula-vignette" aria-hidden="true"></div>
+    <p class="nebula-kicker" id="nebulaKicker">A FIELD NOTE FROM THE UNKNOWN</p>
+    <p class="nebula-line" id="nebulaLine" aria-live="polite"></p>
+    <div class="nebula-title-stack">
+      <h1 class="nebula-title" id="nebulaTitle">Nebula<br>Leftover</h1>
+      <p class="nebula-learning" id="nebulaLearning">Still forming. Still curious.</p>
+    </div>
+    <div class="nebula-controls">
+      <button class="nebula-audio" id="nebulaAudio" type="button" aria-pressed="false">SOUND · OFF</button>
+      <button class="nebula-skip" id="nebulaSkip" type="button">SKIP INTRO ↗</button>
+    </div>
+    <button class="nebula-enter" id="nebulaEnter" type="button">Tap to enter my universe <span>↗</span></button>
+    <button class="nebula-replay" id="nebulaReplay" type="button">↺ Replay intro</button>
+  </section>
+  <canvas id="starfield" aria-hidden="true"></canvas>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <!-- The cinematic intro leads into this quiet portfolio welcome. -->
+  <section class="welcome" id="welcome" aria-labelledby="welcomeTitle">
+    <a class="brand brand-welcome" href="#welcome" aria-label="bluenbeige home"><svg class="brand-symbol" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#F5F1E9" stroke="#173E5E" stroke-width="1.5"/><path d="M7 22c5-4 9-5 13-2l4 3 4-3 5 2 8-3 3 5c-6 5-11 1-17 3-7 2-13 3-20-1z" fill="#D9C39F"/><path d="M4 26c7-6 13 4 20-1s13-4 20 1v1a20 20 0 0 1-40 0z" fill="#243F6A"/><path d="m24 13 1.8 5.2L31 20l-5.2 1.8L24 27l-1.8-5.2L17 20l5.2-1.8z" fill="url(#brandStarGradient)" stroke="#F5F1E9" stroke-width=".8"/></svg><span class="brand-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">blue</span><span class="brand-n">n</span><span class="brand-beige">beige</span><span class="trademark">™</span></span></a>
+    <div class="welcome-center">
+      <p class="eyebrow">COMPUTER SCIENCE · ANURAG UNIVERSITY</p>
+      <h1 id="welcomeTitle" class="brand-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">blue</span><span class="brand-n">n</span><span class="brand-beige">beige</span><span class="trademark">™</span></h1>
+      <p class="welcome-note">A student at the beginning of a much bigger story.</p>
+      <button class="begin-button" id="beginButton" type="button">Enter the story <span aria-hidden="true">↗</span></button>
+    </div>
+    <p class="welcome-index">BLUENBEIGE™ · PORTFOLIO</p>
+  </section>
+
+  <main class="story" id="story" aria-label="bluenbeige portfolio" aria-hidden="true" inert>
+    <header class="topbar">
+      <a class="brand" href="#welcome" id="brandHome" aria-label="Return to bluenbeige welcome screen"><svg class="brand-symbol" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#F5F1E9" stroke="#173E5E" stroke-width="1.5"/><path d="M7 22c5-4 9-5 13-2l4 3 4-3 5 2 8-3 3 5c-6 5-11 1-17 3-7 2-13 3-20-1z" fill="#D9C39F"/><path d="M4 26c7-6 13 4 20-1s13-4 20 1v1a20 20 0 0 1-40 0z" fill="#243F6A"/><path d="m24 13 1.8 5.2L31 20l-5.2 1.8L24 27l-1.8-5.2L17 20l5.2-1.8z" fill="url(#brandStarGradient)" stroke="#F5F1E9" stroke-width=".8"/></svg><span class="brand-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">blue</span><span class="brand-n">n</span><span class="brand-beige">beige</span><span class="trademark">™</span></span></a>
+      <div class="chapter-counter" aria-label="Chapter number"><span id="chapterNumber">01</span><span class="counter-line"></span><span id="chapterTotal">08</span></div>
+      <div class="top-actions"><button class="sound-toggle" id="siteSound" type="button" aria-pressed="false" aria-label="Turn sound on">SOUND · OFF</button><a class="top-contact" href="mailto:spilledcoffeeandtea@gmail.com">LET’S CONNECT <span aria-hidden="true">↗</span></a></div>
+    </header>
+
+    <div class="story-layout">
+      <aside class="side-rail" aria-label="Chapter progress"><nav class="progress-dots" id="progressDots" aria-label="Choose a chapter"></nav></aside>
+      <div class="chapters" id="chapters">
+        <!-- Chapter 1: the hero and a short introduction. -->
+        <section class="chapter active" data-title="Who I am" aria-labelledby="title-who" tabindex="-1">
+          <div class="chapter-content intro-grid">
+            <div class="copy-block">
+              <p class="eyebrow">01 / WHO I AM</p>
+              <h1 class="display-title" id="title-who">Hello, world.<br><em>Still becoming.</em></h1>
+              <p class="lead hero-lead">First-year B.Tech student. Computer science explorer. Still at the beginning—and excited about it.</p>
+              <p class="body-copy hero-bio">I’m studying Computer Science and Engineering at Anurag University, and I’m curious about how ideas turn into useful things people can build on.</p>
+              <button class="text-link next-trigger" type="button">Explore my journey <span aria-hidden="true">↓</span></button>
+            </div>
+            <div class="identity-art" aria-label="bluenbeige planet mark: blue water and beige land">
+              <svg class="brand-symbol identity-symbol" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21" fill="#F5F1E9" stroke="#173E5E" stroke-width="1.5"/><path d="M7 22c5-4 9-5 13-2l4 3 4-3 5 2 8-3 3 5c-6 5-11 1-17 3-7 2-13 3-20-1z" fill="#D9C39F"/><path d="M4 26c7-6 13 4 20-1s13-4 20 1v1a20 20 0 0 1-40 0z" fill="#243F6A"/><path d="m24 13 1.8 5.2L31 20l-5.2 1.8L24 27l-1.8-5.2L17 20l5.2-1.8z" fill="url(#brandStarGradient)" stroke="#F5F1E9" stroke-width=".8"/></svg>
+              <svg class="hero-orbit marginalia-draw" viewBox="0 0 360 360" aria-hidden="true"><ellipse class="sketch-path ink-blue" pathLength="1" cx="180" cy="180" rx="153" ry="91" transform="rotate(-28 180 180)"/><path class="sketch-path ink-beige" pathLength="1" d="M63 107l9 3-4 8m226 122 10 3-4 8"/><path class="sketch-path ink-blue" pathLength="1" d="M93 58l3 7 7 3-7 3-3 7-3-7-7-3 7-3zm180 30 2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/></svg>
+              <span class="identity-wordmark brand-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">blue</span><span class="brand-n">n</span><span class="brand-beige">beige</span><span class="trademark">™</span></span>
+            </div>
+              <svg class="hero-constellation marginalia-draw" viewBox="0 0 260 160" aria-hidden="true"><path class="sketch-path ink-blue" pathLength="1" d="m16 118 48-42 43 20 43-68 40 47 53-30"/><path class="sketch-path ink-beige" pathLength="1" d="m16 118 48-42 43 20 43-68 40 47 53-30"/><circle class="sketch-path ink-beige" pathLength="1" cx="16" cy="118" r="3"/><circle class="sketch-path ink-blue" pathLength="1" cx="64" cy="76" r="3"/><circle class="sketch-path ink-beige" pathLength="1" cx="107" cy="96" r="3"/><circle class="sketch-path ink-blue" pathLength="1" cx="150" cy="28" r="3"/></svg>
+            <svg class="hero-down-arrow marginalia-draw" viewBox="0 0 100 70" aria-hidden="true"><path class="sketch-path ink-beige" pathLength="1" d="M8 8c25 2 51 8 59 29 5 13 0 22-13 27m0 0 4-13m-4 13 14-2"/></svg>
+          </div>
+        </section>
+
+        <!-- Chapter 2: the education timeline, in the requested order. -->
+        <section class="chapter" data-title="My journey" aria-labelledby="title-journey" tabindex="-1">
+          <div class="chapter-content journey-content">
+            <p class="eyebrow">02 / MY JOURNEY</p><h2 class="section-title" id="title-journey">One chapter <em>at a time.</em></h2>
+            <p class="section-intro">Each step has given me something new to build on.</p>
+            <div class="timeline" id="timeline"><div class="timeline-line"><span class="timeline-fill"></span></div>
+              <article class="timeline-item" data-timeline="1"><span class="timeline-year">01 / SCHOOL</span><div class="timeline-node" aria-hidden="true"></div><div class="timeline-card"><p class="timeline-meta">NEARLY 8 YEARS</p><h3>Keshava Reddy School</h3><p>Scored 593 out of 600 in SSC. Passed the Physics Olympiad in 9th standard, conducted by the Indian Olympiad Union.</p></div></article>
+              <article class="timeline-item" data-timeline="2"><span class="timeline-year">02 / JUNIOR COLLEGE</span><div class="timeline-node" aria-hidden="true"></div><div class="timeline-card"><p class="timeline-meta">2 YEARS</p><h3>Narayana Junior College</h3><p>Prepared for the All India Narayana Scholarship and Aptitude Test (AINSAT) in 11th standard.</p></div></article>
+              <article class="timeline-item" data-timeline="3"><span class="timeline-year">03 / RIGHT NOW</span><div class="timeline-node" aria-hidden="true"></div><div class="timeline-card"><p class="timeline-meta">B.TECH · CSE</p><h3>Anurag University</h3><p>I’m studying Python, core programming fundamentals, and problem-solving, with a focus on building real projects from scratch.</p></div></article>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 3: personal milestones. -->
+        <section class="chapter" data-title="Proud moments" aria-labelledby="title-proud" tabindex="-1">
+          <div class="chapter-content proud-content"><p class="eyebrow">03 / MOMENTS I’M PROUD OF</p><h2 class="section-title" id="title-proud">Small milestones. <em>Lasting momentum.</em></h2><p class="section-intro">A few achievements I carry with me as a reason to keep learning.</p>
+            <div class="achievement-grid">
+              <button class="achievement-card" data-detail="ssc"><span class="achievement-icon" aria-hidden="true">✧</span><span class="card-label">SCHOOL</span><strong>593/600</strong><span class="card-foot">SSC · Keshava Reddy</span><span class="card-arrow" aria-hidden="true">↗</span></button>
+              <button class="achievement-card" data-detail="olympiad"><span class="achievement-icon" aria-hidden="true">⌬</span><span class="card-label">PHYSICS</span><strong>Olympiad</strong><span class="card-foot">Passed · 9th standard</span><span class="card-arrow" aria-hidden="true">↗</span></button>
+              <button class="achievement-card" data-detail="ainsat"><span class="achievement-icon" aria-hidden="true">◈</span><span class="card-label">SCHOLARSHIP TEST</span><strong>AINSAT</strong><span class="card-foot">11th standard</span><span class="card-arrow" aria-hidden="true">↗</span></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 4: current studies and plans. -->
+        <section class="chapter" data-title="What I’m doing now" aria-labelledby="title-now" tabindex="-1">
+          <div class="chapter-content now-content"><p class="eyebrow">04 / WHAT I’M DOING NOW</p><h2 class="section-title" id="title-now">Curiosity, <em>with a to-do list.</em></h2><p class="section-intro">A few things I’m spending my time on right now. Open a card for a little more.</p>
+            <div class="now-grid">
+              <button class="now-card" data-detail="degree"><span class="now-label">STUDYING</span><strong>B.Tech CSE</strong><small>Anurag University</small><span class="expand-mark" aria-hidden="true">+</span></button>
+              <button class="now-card" data-detail="languages"><span class="now-label">LEARNING</span><strong>Python · C</strong><small>HTML · CSS</small><span class="expand-mark" aria-hidden="true">+</span></button>
+              <button class="now-card" data-detail="quantum"><span class="now-label">EXPLORING</span><strong>Quantum ideas</strong><small>Planning a first research paper</small><span class="expand-mark" aria-hidden="true">+</span></button>
+              <button class="now-card project-card" data-detail="project"><span class="now-label">DREAMING UP</span><strong>Project sharing</strong><small>A place to save &amp; share projects</small><span class="expand-mark" aria-hidden="true">+</span></button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Chapter 05: personal vision, kept as its own focused slide. -->
+        <section class="chapter" data-title="Personal vision" aria-labelledby="title-future" tabindex="-1">
+          <div class="chapter-content vision-content"><div class="section-meta-static"><span class="section-count">FIELD NOTE · 01</span><span class="section-name">PERSONAL VISION</span></div><div class="future-quote"><h2 id="title-future">“Software is a new layer in humanity’s oldest habit: making tools, then making more possible together.”</h2><p>I’m working towards becoming a software developer who also does real research, one step at a time.</p><button class="icon-hotspot future-hotspot" data-detail="future" aria-label="Why this goal matters to me"><span aria-hidden="true">✳</span></button></div><button class="text-link" type="button" data-go-next>Open the field notes <span aria-hidden="true">→</span></button></div>
+        </section>
+
+        <!-- Chapter 06: two cinematic archive views with quote-led figure selection. -->
+        <section class="chapter archive-chapter" data-title="Archive" aria-labelledby="title-archive" tabindex="-1">
+          <div class="chapter-content archive-content">
+            <div class="archive-heading-row">
+              <div><p class="archive-kicker">ARCHIVE · SIX STUDIES</p><h2 class="archive-heading" id="title-archive">Ideas move when<br><em>someone makes them real.</em></h2></div>
+              <div class="archive-switcher" role="tablist" aria-label="Archive chapters">
+                <button class="archive-tab is-active" id="archiveTabBuilders" type="button" role="tab" aria-selected="true" aria-controls="archiveViewBuilders" data-archive-select="0"><span>01</span><small>CRAFT &amp; PRODUCT</small></button>
+                <button class="archive-tab" id="archiveTabPrinciples" type="button" role="tab" aria-selected="false" aria-controls="archiveViewPrinciples" data-archive-select="1"><span>02</span><small>FIRST PRINCIPLES &amp; SCALE</small></button>
+                <span class="archive-progress" aria-hidden="true"><i id="archiveProgressFill"></i></span>
+              </div>
+            </div>
+            <div class="archive-stage" id="archiveViews" aria-live="polite">
+              <figure class="archive-visual" id="fieldReferenceFrame">
+                <img id="fieldReferenceImage" src="https://commons.wikimedia.org/wiki/Special:FilePath/Steve_Jobs_%28Apple_computer%29_%28LOC%29.jpg?width=1400" alt="Steve Jobs beside an Apple Macintosh computer, 1984" loading="lazy" decoding="async">
+                <figcaption><span>FIELD STUDY</span><strong id="fieldPersonName">STEVE JOBS</strong></figcaption>
+                <span class="archive-visual-index" id="fieldIndex">01 — 06</span>
+              </figure>
+              <div class="archive-story">
+                <section class="archive-view is-active" id="archiveViewBuilders" data-archive-view="0" role="tabpanel" aria-labelledby="archiveTabBuilders" aria-hidden="false">
+                  <p class="archive-view-label">01 / CRAFT &amp; PRODUCT</p>
+                  <nav class="archive-people" aria-label="Builders and product craft figures">
+                    <button class="archive-person is-selected" type="button" data-person="jobs" aria-pressed="true">Steve Jobs</button>
+                    <button class="archive-person" type="button" data-person="zuckerberg" aria-pressed="false">Mark Zuckerberg</button>
+                    <button class="archive-person" type="button" data-person="kothari" aria-pressed="false">Tanay Kothari</button>
+                  </nav>
+                </section>
+                <section class="archive-view" id="archiveViewPrinciples" data-archive-view="1" role="tabpanel" aria-labelledby="archiveTabPrinciples" aria-hidden="true" inert>
+                  <p class="archive-view-label">02 / FIRST PRINCIPLES &amp; SCALE</p>
+                  <nav class="archive-people" aria-label="First principles and scale figures">
+                    <button class="archive-person" type="button" data-person="musk" aria-pressed="false">Elon Musk</button>
+                    <button class="archive-person" type="button" data-person="altman" aria-pressed="false">Sam Altman</button>
+                    <button class="archive-person" type="button" data-person="alexander" aria-pressed="false">Alexander the Great</button>
+                  </nav>
+                </section>
+                <blockquote class="archive-quote" id="fieldQuote">“Design is not just what it looks like and feels like. Design is how it works.”</blockquote>
+                <p class="archive-quote-source" id="fieldQuoteSource">STEVE JOBS · 2003</p>
+                <p class="archive-takeaway" id="fieldTakeaway">As I build my first pages, I’m learning that clarity is part of the engineering—not a final coat of paint.</p>
+                <div class="archive-links"><a class="archive-source" id="fieldSource" href="https://www.nytimes.com/2003/11/30/magazine/the-guts-of-a-new-machine.html" target="_blank" rel="noopener">QUOTE SOURCE ↗</a><a class="archive-source" id="fieldPhotoSource" href="https://commons.wikimedia.org/wiki/File:Steve_Jobs_(Apple_computer)_(LOC).jpg" target="_blank" rel="noopener">IMAGE CREDIT ↗</a></div>
+              </div>
+            </div>
+            <div class="archive-bottomline"><span>06 / 08 · MINDSET INTO METHOD</span><span>SELECT A NAME · FOLLOW THE IDEA</span></div>
+          </div>
+        </section>
+
+        <!-- Chapter 07: email and social links. -->
+        <section class="chapter" data-title="Contact" aria-labelledby="title-contact" tabindex="-1">
+          <div class="chapter-content contact-content"><div class="contact-copy"><p class="eyebrow">07 / CONTACT</p><h2 class="section-title" id="title-contact">Let’s make<br><em>something useful.</em></h2><p class="lead">I’d love to hear from you.</p><p class="body-copy">Ideas, research rabbit holes, project collaborations, or a simple hello—my inbox is open.</p>
+            <a class="email-button" href="mailto:spilledcoffeeandtea@gmail.com"><span aria-hidden="true">✉</span> spilledcoffeeandtea@gmail.com <b aria-hidden="true">↗</b></a>
+          </div></div>
+        </section>
+
+        <!-- Chapter 08: drifting stellar dust frames the living-world bluenbeige mark. -->
+        <section class="chapter ending" data-title="A final note" aria-labelledby="title-ending" tabindex="-1">
+          <div class="ending-content"><p class="eyebrow ending-label">A NOTE FROM THE EDGE OF BECOMING</p><div class="ending-title-wrap"><svg class="cosmic-marginalia marginalia-draw" viewBox="0 0 700 170" aria-hidden="true"><path class="sketch-path ink-blue" pathLength="1" d="M34 112c34-74 88-94 127-53 33 36-8 73-43 50-26-17 1-46 22-31m391 32c38-72 91-93 130-52 32 34-8 72-44 49-25-17 2-47 23-31"/><path class="sketch-path ink-beige" pathLength="1" d="M230 21l4 10 10 4-10 4-4 10-4-10-10-4 10-4zm244 92l3 8 8 3-8 3-3 8-3-8-8-3 8-3z"/></svg><h2 class="ending-heading" id="title-ending">Nebula leftover.</h2></div>
+            <p class="ending-quote">“Still forming. Still full of possibility.”</p>
+            <!-- Blue water and sandy land form the bluenbeige planet mark. -->
+            <div class="ending-drift" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <span class="signature-aura" aria-hidden="true"></span>
+            <div class="bluenbeige-signature" id="bluenbeigeSignature" aria-label="bluenbeige planetary signature: blue water and beige land">
+              <svg class="pulse-mark identity-symbol" viewBox="0 0 48 48" role="img" aria-labelledby="pulseTitle">
+                <title id="pulseTitle">bluenbeige blue and beige landscape mark</title>
+                <circle class="pulse-ring" cx="24" cy="24" r="21"/>
+                <path class="pulse-land" d="M7 22c5-4 9-5 13-2l4 3 4-3 5 2 8-3 3 5c-6 5-11 1-17 3-7 2-13 3-20-1z"/>
+                <path class="pulse-ocean" d="M4 26c7-6 13 4 20-1s13-4 20 1v1a20 20 0 0 1-40 0z"/><path class="pulse-core" d="m24 13 1.8 5.2L31 20l-5.2 1.8L24 27l-1.8-5.2L17 20l5.2-1.8z" fill="url(#brandStarGradient)" stroke="#F5F1E9" stroke-width=".8"/>
+              </svg>
+              <span class="pulse-wordmark brand-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">blue</span><span class="brand-n">n</span><span class="brand-beige">beige</span><span class="trademark">™</span></span>
+              <span class="pulse-caption">A SMALL SIGNAL, STILL GROWING</span>
+            </div>
+            <p class="signature-caption">Thanks for visiting this small universe.</p><button class="replay-signature" id="replaySignature" type="button"><span aria-hidden="true">↺</span> Replay pulse</button>
+            <a class="ending-email" href="mailto:spilledcoffeeandtea@gmail.com">spilledcoffeeandtea@gmail.com <span aria-hidden="true">↗</span></a>
+          </div>
+        </section>
+      </div>
+    </div>
+    <footer class="site-footer"><span>© <span id="year"></span> · <span class="footer-wordmark" aria-label="bluenbeige trademark"><span class="brand-blue">BLUE</span><span class="brand-n">N</span><span class="brand-beige">BEIGE</span><span class="trademark">™</span></span></span></footer>
+  </main>
+
+  <!-- Chapter icons open this accessible detail panel. -->
+  <dialog class="detail-dialog" id="detailDialog" aria-labelledby="dialogTitle"><button class="dialog-close" id="dialogClose" type="button" aria-label="Close details">×</button><span class="dialog-kicker">A CLOSER LOOK</span><div class="dialog-icon" id="dialogIcon" aria-hidden="true">✧</div><h2 id="dialogTitle">A detail</h2><p id="dialogText"></p><ul class="dialog-deliverables" id="dialogDeliverables" hidden></ul><span class="dialog-foot">FIELD NOTE · BLUENBEIGE</span></dialog>
+</body>
+</html>

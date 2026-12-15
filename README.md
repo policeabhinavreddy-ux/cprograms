@@ -1,5 +1,7 @@
 # bluenbeige ™ — Portfolio
 
+**Live site:** https://policeabhinavreddy-ux.github.io/cprograms/
+
 A responsive portfolio built with plain HTML, CSS and JavaScript. It opens with a cinematic **Nebula Leftover** sequence, then reveals ten vertically stacked chapters that visitors can scroll through naturally. The progress dots and header counter follow the active chapter. The final chapter closes with an animated bluenbeige living-world mark. No framework or build step is needed.
 
 ## Files
@@ -40,13 +42,6 @@ Double-click `index.html`. Google Fonts require an internet connection; system f
 - Add a portrait to `assets/` if you want one; the current design uses abstract artwork.
 - Review the AINSAT wording and other education details for accuracy.
 - Adjust the bluenbeige SVG mark or the drifting finale particles in `index.html` and `style.css` if you want a different signature.
-
-
-
-
-
-
-
 
 Chapter 05 is the personal vision slide. Chapter 06 is the two-view cinematic archive, with figure selectors and sourced quotations. Chapters 07–08 are Contact and the closing Nebula page. Hand-sketched SVG details draw in where appropriate, and reduced motion is respected.
 
